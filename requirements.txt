@@ -1,0 +1,6 @@
+Django>=4.2
+psycopg2-binary>=2.9
+matplotlib>=3.7
+numpy>=1.24  # Часто требуется для matplotlib
+pandas>=2.0  # Если работаете с данными
+Pillow>=10.0  # Для работы с изображениями

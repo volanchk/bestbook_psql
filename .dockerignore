@@ -1,0 +1,23 @@
+# Python specific files and directories
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv
+
+# Version control
+.git
+.gitignore
+
+# Environment variables and secrets (adjust as needed)
+.env
+
+# IDE specific files
+.idea
+.DS_Store
+
+# Docker specific files
+Dockerfile
+docker-compose*.yml
+.dockerignore
